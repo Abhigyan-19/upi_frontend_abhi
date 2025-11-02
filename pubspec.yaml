@@ -1,0 +1,35 @@
+name: upi_frontend
+description: UPI Web App connected to Spring Boot backend
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.19.0
+
+  # Networking & Local Storage
+  dio: ^5.4.0
+  shared_preferences: ^2.2.2
+
+  # Routing
+  go_router: ^10.1.2
+
+  # UI & Animations
+  fluttertoast: ^8.2.4
+  google_fonts: ^5.1.0
+
+  # State Management (simple)
+  provider: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
